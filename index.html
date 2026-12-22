@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오산발마사지</title>
+<meta name="description" content="오산시 대원로15번길 발마사지·발관리 매장. 45분 40,000원, 연중무휴 오전 9시~저녁 8시. 예약 010-4683-0080">
+<link rel="canonical" href="https://osanbal.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://osanbal.com/">
+<meta property="og:title" content="오산발마사지">
+<meta property="og:description" content="오산시 대원로15번길 15 · 45분 40,000원 · 연중무휴 오전 9시~저녁 8시">
+<meta property="og:image" content="https://osanbal.com/img/front.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141414);
+--ink:light-dark(#1d1d1f,#f3f3f3);
+--soft:light-dark(#5b5b60,#b5b5ba);
+--tint:light-dark(#f4f4f6,#1f1f22);
+--line:light-dark(#e3e3e8,#333338);
+--red:light-dark(#d7262e,#ff5a5f);
+--yel:#f7c800;--blk:#1d1d1f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3{margin:0;line-height:1.15;font-weight:900}
+h1,h2{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;letter-spacing:.01em}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}
+h3{font-size:20px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.r{color:var(--red)}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:60ch;margin:0 0 28px}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+.feet{width:1.1em;height:1.1em;flex:none}
+
+/* nav */
+nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:16px;min-height:62px}
+.logo{display:flex;align-items:center;gap:8px;font-family:"Black Han Sans",sans-serif;font-size:24px;text-decoration:none;white-space:nowrap}
+nav .scroll{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav .scroll a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;font-weight:500}
+nav .scroll a:hover,nav .scroll a:focus-visible{background:var(--tint)}
+.call{flex:none;background:var(--red);color:#fff;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:15px}
+@media(max-width:760px){nav .in{flex-wrap:wrap;gap:0 12px;padding-top:8px}.call{margin-left:auto}nav .scroll{order:3;width:100%;margin:0 -12px}}
+
+/* hero */
+.hero .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sub{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;background:var(--tint);padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(40px,6vw,64px);margin:16px 0 18px}
+.hero p{color:var(--soft);max-width:32em;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn.p{background:var(--red);color:#fff}
+.btn.g{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.shot{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -18px #0006}
+.shot img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.shot span{position:absolute;left:14px;bottom:14px;background:#000a;color:#fff;font-size:14px;padding:5px 12px;border-radius:999px}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+
+/* key strip */
+.strip{background:var(--blk);color:#fff}
+.strip .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.strip div{display:flex;flex-direction:column;gap:2px}
+.strip small{color:#bdbdc2;font-size:14px}
+.strip b{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(24px,3.4vw,38px);line-height:1.1}
+.strip b em{font-style:normal;color:var(--yel)}
+.strip a{text-decoration:none}
+@media(max-width:640px){.strip .in{grid-template-columns:minmax(0,1fr)}}
+
+/* gallery */
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(78%,420px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;background:var(--tint)}
+.gal figcaption{font-size:15px;margin-top:8px;color:var(--soft)}
+.gal figcaption b{color:var(--ink);display:block;font-size:16px}
+.galnav{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.galnav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.ghead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px}
+
+/* price */
+.price{background:var(--tint)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);align-items:stretch}
+.main{background:var(--bg);border-radius:22px;padding:clamp(24px,4vw,40px);border:2px solid var(--ink);display:flex;flex-direction:column;gap:14px}
+.main .amt{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;font-family:"Black Han Sans",sans-serif}
+.main .amt span{font-size:clamp(30px,4vw,44px)}
+.main .amt strong{font-weight:400;font-size:clamp(44px,7vw,76px);color:var(--red);line-height:1}
+.main ul{margin:0;padding-left:1.2em;color:var(--soft)}
+.add{border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+.add h3{font-size:17px;margin-bottom:6px}
+.add div div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.add div div:last-child{border:0}
+.add b{color:var(--red)}
+.steps{display:grid;gap:0;counter-reset:s;align-content:start}
+.steps div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--yel);color:#1d1d1f;font-weight:900}
+.steps p{margin:2px 0 0;color:var(--soft);font-size:15px}
+@media(max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.about ul{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.about li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px}
+.about li svg{width:40px;height:40px}
+.about li b{display:block;font-size:17px}
+.about li span{color:var(--soft);font-size:15px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.duo img{border-radius:16px;width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+@media(max-width:860px){.about .in{grid-template-columns:minmax(0,1fr)}}
+
+/* location */
+.loc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.addr{background:var(--blk);color:#fff;border-radius:22px;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.addr .big{font-family:"Black Han Sans",sans-serif;font-size:clamp(26px,3.2vw,36px);line-height:1.25}
+.addr .btn{min-height:44px;padding:0 16px;font-size:15px}
+.addr .btn.g{color:#fff}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px}
+dt{font-weight:700}dd{margin:0;color:var(--soft)}
+@media(max-width:860px){.loc{grid-template-columns:minmax(0,1fr)}}
+
+/* form */
+.book{background:var(--red);color:#fff}
+.book .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
+.book .lead{color:#ffe3e3}
+.book .tel{font-family:"Black Han Sans",sans-serif;font-size:clamp(28px,3.6vw,40px);text-decoration:none;display:block;margin-top:6px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-size:15px;font-weight:500}
+label.w{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 14px;border-radius:12px;border:0;background:#fff;color:#1d1d1f}
+textarea{min-height:96px;resize:vertical}
+.book .btn.k{background:var(--blk);color:#fff;grid-column:1/-1}
+#out{grid-column:1/-1;display:none;background:#fff;color:#1d1d1f;border-radius:14px;padding:18px}
+#out pre{white-space:pre-wrap;margin:0 0 12px;font:inherit;font-size:15px}
+#out .btn{background:var(--red);color:#fff}
+@media(max-width:860px){.book .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.more a{display:flex;flex-direction:column;gap:6px;text-decoration:none;border:2px solid var(--ink);border-radius:20px;padding:24px}
+.more a:hover{background:var(--tint)}
+.more small{font-weight:700;color:var(--red);font-size:14px}
+.more b{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.15}
+.more span{color:var(--soft);font-size:15px}
+.more i{font-style:normal;font-weight:700;margin-top:6px}
+@media(max-width:700px){.more{grid-template-columns:minmax(0,1fr)}}
+footer{background:#111;color:#a9a9ae;font-size:14px}
+footer a{color:#fff}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer p{margin:0}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ft" viewBox="0 0 40 40">
+    <g fill="#f7c800" stroke="#1d1d1f" stroke-width="1.6">
+      <path d="M9 18c-3 5-3 14 2 17 4 2 7-2 7-6 0-5-2-8-1-13-1-3-6-3-8 2z"/>
+      <circle cx="11" cy="9" r="2.6"/><circle cx="15.5" cy="8.5" r="2"/><circle cx="19" cy="10.5" r="1.7"/><circle cx="7" cy="12" r="1.9"/>
+      <path d="M31 18c3 5 3 14-2 17-4 2-7-2-7-6 0-5 2-8 1-13 1-3 6-3 8 2z"/>
+      <circle cx="29" cy="9" r="2.6"/><circle cx="24.5" cy="8.5" r="2"/><circle cx="21" cy="10.5" r="1.7"/><circle cx="33" cy="12" r="1.9"/>
+    </g>
+  </symbol>
+</svg>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top"><svg class="feet"><use href="#ft"/></svg>오산<span class="r">발</span>마사지</a>
+    <div class="scroll">
+      <a href="#inside">매장 둘러보기</a>
+      <a href="#price">가격·이용 순서</a>
+      <a href="#about">매장 소개</a>
+      <a href="#map">오시는 길</a>
+      <a href="#book">예약</a>
+    </div>
+    <a class="call" href="tel:01046830080">전화 예약</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="in">
+    <div>
+      <span class="sub"><svg class="feet"><use href="#ft"/></svg>오산 발 건강센터</span>
+      <h1>오산<span class="r">발</span>마사지</h1>
+      <p>오산시 대원로15번길 골목에 새로 문을 연 발관리 매장입니다. 기본으로 발부터 무릎 위까지 풀어 드리고, 원하시면 등·어깨처럼 불편한 부위도 간단히 함께 풀어 드립니다.</p>
+      <div class="btns">
+        <a class="btn p" href="tel:01046830080">010-4683-0080 전화하기</a>
+        <a class="btn g" href="#inside">매장 둘러보기</a>
+      </div>
+    </div>
+    <div class="shot">
+      <img src="img/front.jpg" alt="오산발마사지 매장 외관. 흰 간판에 검정과 빨강 글씨로 오산발마사지, 유리창에 영업시간과 전화번호가 붙어 있다" width="1400" height="1050">
+      <span>대원로15번길 15 매장 입구</span>
+    </div>
+  </div>
+</header>
+
+<section class="strip band" style="padding-block:28px">
+  <div class="in">
+    <div><small>발관리 코스</small><b>45분 <em>40,000원</em></b></div>
+    <div><small>영업시간 · 연중무휴</small><b>오전 9시 ~ 저녁 8시</b></div>
+    <div><small>예약 문의</small><a href="tel:01046830080"><b>010-4683-0080</b></a></div>
+  </div>
+</section>
+
+<section class="band" id="inside">
+  <div class="in">
+    <div class="ghead">
+      <div>
+        <h2>매장 둘러보기</h2>
+        <p class="lead" style="margin:0">처음 오시는 분도 편하시도록 실제 매장 모습을 그대로 보여 드립니다.</p>
+      </div>
+      <div class="galnav"><button id="gp" type="button" aria-label="이전 사진">‹</button><button id="gn" type="button" aria-label="다음 사진">›</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="매장 사진" style="margin-top:22px"></div>
+  </div>
+</section>
+
+<section class="band price" id="price">
+  <div class="in">
+    <h2>가격과 이용 순서</h2>
+    <p class="lead">복잡한 코스 없이 한 가지 코스로 정직하게 운영합니다.</p>
+    <div class="pgrid">
+      <div class="main">
+        <h3>발관리 코스</h3>
+        <div class="amt"><span>45분</span><strong>40,000원</strong></div>
+        <ul>
+          <li>기본: 발부터 무릎 위까지</li>
+          <li>원하시면 등·어깨 등 불편한 부위도 간단히 함께</li>
+          <li>압 세기는 시작 전에 편하신 대로 맞춰 드립니다</li>
+          <li>침대가 두 개라 두 분이 나란히 받으실 수 있습니다</li>
+        </ul>
+        <div class="add">
+          <h3>시간 추가</h3>
+          <div id="addRows"></div>
+        </div>
+      </div>
+      <div class="steps" id="steps"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="in">
+    <div>
+      <h2>작은 매장이라<br>더 세심하게</h2>
+      <p class="lead">오산발마사지는 대원로 골목의 작은 발관리 매장입니다. 한꺼번에 많은 손님을 받기보다 오신 분께 집중합니다. 서서 일하시는 분, 오래 걸으시는 분, 오래 앉아 계셔서 다리가 무거운 분이 편하게 쉬어 가실 수 있는 곳을 만들고 있습니다.</p>
+      <ul id="points"></ul>
+    </div>
+    <div class="duo">
+      <img src="img/room2.jpg" alt="침대 두 개가 놓인 관리실. 벽에 발 반사부위도 포스터와 대나무 소쿠리 그림이 걸려 있다" loading="lazy">
+      <img src="img/care.jpg" alt="커튼으로 나뉜 공간에서 관리사가 손님의 발과 다리를 관리하는 모습" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="map">
+  <div class="in">
+    <h2>오시는 길</h2>
+    <p class="lead">대원로15번길 안쪽, 흰 간판에 노란 발 모양 돌출 간판이 보이는 곳입니다.</p>
+    <div class="loc">
+      <div class="addr">
+        <div class="big">경기도 오산시<br>대원로15번길 15</div>
+        <div class="btns">
+          <a class="btn p" href="https://map.naver.com/p/search/%EC%98%A4%EC%82%B0%EC%8B%9C%20%EB%8C%80%EC%9B%90%EB%A1%9C15%EB%B2%88%EA%B8%B8%2015">네이버 지도</a>
+          <a class="btn g" href="https://map.kakao.com/?q=%EC%98%A4%EC%82%B0%EC%8B%9C%20%EB%8C%80%EC%9B%90%EB%A1%9C15%EB%B2%88%EA%B8%B8%2015">카카오맵</a>
+          <button class="btn g" id="copyAddr" type="button">주소 복사</button>
+        </div>
+        <span id="copyMsg" style="font-size:14px;color:#d8d8dc" aria-live="polite"></span>
+      </div>
+      <div>
+        <dl>
+          <dt>전화</dt><dd><a href="tel:01046830080">010-4683-0080</a></dd>
+          <dt>영업시간</dt><dd>오전 9시 ~ 저녁 8시</dd>
+          <dt>휴무일</dt><dd>없음 (연중무휴)</dd>
+          <dt>주차</dt><dd>문화의거리 제2공영주차장 (1시간 무료)</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band book" id="book">
+  <div class="in">
+    <div>
+      <h2>예약하기</h2>
+      <p class="lead">전화가 가장 빠릅니다. 통화가 어려우시면 아래 칸을 채워 예약 문자를 만들어 보내 주세요.</p>
+      <a class="tel" href="tel:01046830080">010-4683-0080</a>
+    </div>
+    <form id="f" novalidate>
+      <label>성함<input id="nm" autocomplete="name" placeholder="홍길동"></label>
+      <label>인원<select id="ppl"><option>1명</option><option>2명</option></select></label>
+      <label>희망 날짜<input id="dt" type="date"></label>
+      <label>희망 시간<input id="tm" type="time" value="18:00" min="09:00" max="19:15"></label>
+      <label class="w">시간<select id="add"></select></label>
+      <label class="w">요청 사항<textarea id="req" placeholder="예: 압은 약하게, 어깨도 조금 풀어 주세요"></textarea></label>
+      <button class="btn k" type="submit">예약 문자 만들기</button>
+      <div id="out" aria-live="polite">
+        <pre id="msg"></pre>
+        <button class="btn" type="button" id="copyMsgBtn">문자 내용 복사</button>
+        <span id="copied" style="margin-left:10px;font-size:14px"></span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="in">
+    <p>오산발마사지 (오산 발 건강센터) · 경기도 오산시 대원로15번길 15 · 010-4683-0080</p>
+    <p>발관리 전문 매장 · 의료 행위를 하지 않습니다</p>
+  </div>
+</footer>
+
+<script>
+{
+const TEL='010-4683-0080';
+const ADDR='경기도 오산시 대원로15번길 15';
+const photos=[
+  ['lobby','들어오시면 바로 카운터','실내화로 갈아 신고 카운터에서 안내를 받으세요.'],
+  ['room2','침대 두 개짜리 관리실','두 분이 함께 오셔도 나란히 받으실 수 있습니다.'],
+  ['care2','커튼으로 나뉜 관리 공간','옆 손님과 시선이 마주치지 않도록 커튼을 칩니다.'],
+  ['room1','조용한 안쪽 방','창 블라인드로 빛을 줄여 편히 쉬실 수 있습니다.'],
+  ['lounge','대기 공간','예약 시간 전에 앉아서 기다리실 수 있습니다.'],
+  ['locker','개인 사물함','열쇠가 달린 사물함에 소지품을 보관하세요.'],
+  ['curtain','밝은 낮 시간 관리실','에어컨과 선풍기로 실내 온도를 맞춥니다.'],
+  ['entrance','매장 안에서 본 입구','유리문 너머로 대원로15번길이 보입니다.']
+];
+const steps=[
+  ['전화 예약','전화로 시간을 맞추고 방문하시길 추천드립니다.'],
+  ['실내화·사물함','신발을 벗고 소지품은 사물함에 넣어 두세요.'],
+  ['기본 발마사지','발부터 무릎 위까지, 압 세기를 여쭤보고 맞춰 드립니다.'],
+  ['원하시면 등·어깨도','불편한 부위를 말씀해 주시면 간단히 함께 풀어 드립니다.']
+];
+const ic=d=>`<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#f7c800"/><path d="${d}" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const points=[
+  [ic('M12 14h16v14h-16z M20 14v14 M16 21h1 M23 21h1'),'개인 사물함','소지품을 잠가 두고 편하게 받으세요.'],
+  [ic('M11 27v-8h18v8 M11 23h18 M14 19v-3h5v3'),'2인 동시 관리','침대 두 개, 가족·친구와 함께 오셔도 됩니다.'],
+  [ic('M13 12v16 M27 12v16 M13 12q7 6 14 0'),'커튼으로 나뉜 공간','다른 손님 신경 쓰지 않고 쉬실 수 있습니다.'],
+  [ic('M20 11a3 3 0 1 1 0 .1 M13 29q0-11 7-11t7 11 M13 21l-3 3 M27 21l3 3'),'등·어깨도 간단히','발마사지 중 불편한 부위를 말씀해 주시면 함께 풀어 드립니다.']
+];
+const adds=[[15,10000],[30,20000],[45,30000],[60,40000]];
+const won=n=>n.toLocaleString('ko-KR')+'원';
+const $=i=>document.getElementById(i);
+$('addRows').innerHTML=adds.map(([m,w])=>`<div><span>${m}분 추가</span><b>${won(w)}</b></div>`).join('');
+$('add').innerHTML='<option>기본 45분 (40,000원)</option>'+adds.map(([m,w])=>`<option>${45+m}분: 기본 + ${m}분 추가 (${won(40000+w)})</option>`).join('');
+$('gal').innerHTML=photos.map(([f,t,d])=>`<figure><img src="img/${f}.jpg" alt="${t}" loading="lazy"><figcaption><b>${t}</b>${d}</figcaption></figure>`).join('');
+$('steps').innerHTML=steps.map(([t,d])=>`<div><span><h3>${t}</h3><p>${d}</p></span></div>`).join('');
+$('points').innerHTML=points.map(([s,t,d])=>`<li>${s}<div><b>${t}</b><span>${d}</span></div></li>`).join('');
+
+const gal=$('gal'),move=dir=>{const w=gal.querySelector('figure').offsetWidth+14;gal.scrollBy({left:dir*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('gp').addEventListener('click',()=>move(-1));$('gn').addEventListener('click',()=>move(1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();move(-1)}if(e.key==='ArrowRight'){e.preventDefault();move(1)}});
+
+const now=new Date(),p2=n=>String(n).padStart(2,'0');
+const today=`${now.getFullYear()}-${p2(now.getMonth()+1)}-${p2(now.getDate())}`;
+$('dt').min=today;if(!$('dt').value)$('dt').value=today;
+
+const copy=async(text,el,ok)=>{try{await navigator.clipboard.writeText(text);el.textContent=ok}catch(e){el.textContent='복사가 안 되면 길게 눌러 직접 복사해 주세요.'}};
+$('copyAddr').addEventListener('click',()=>copy(ADDR,$('copyMsg'),'주소를 복사했어요.'));
+
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const nm=$('nm').value.trim();
+  if(!nm){$('nm').focus();$('nm').placeholder='성함을 적어 주세요';return}
+  let day='날짜 미정';
+  if($('dt').value){const [y,m,d]=$('dt').value.split('-').map(Number);day=`${m}월 ${d}일(${'일월화수목금토'[new Date(y,m-1,d).getDay()]})`}
+  const text=`[오산발마사지 예약 문의]\n성함: ${nm}\n인원: ${$('ppl').value}\n날짜: ${day} ${$('tm').value||''}\n시간: ${$('add').value}`+($('req').value.trim()?`\n요청: ${$('req').value.trim()}`:'');
+  $('msg').textContent=text+`\n\n보내실 번호: ${TEL}`;
+  $('out').style.display='block';$('copied').textContent='';
+  $('out').scrollIntoView({block:'nearest'});
+  $('copyMsgBtn').onclick=()=>copy(text,$('copied'),`복사했어요. ${TEL}로 문자를 보내 주세요.`);
+});
+}
+</script>
+</body>
+</html>
